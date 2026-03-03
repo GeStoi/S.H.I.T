@@ -1,8 +1,8 @@
-# AASS: Automatic Anal Servo System
+# ASS: Anal Servo System
 
 **AI Agent赋能的全自动提肛舵机系统**
 
-基于树莓派Pi 5的AI Agent赋能全自动提肛舵机系统（Automatic Anal Servo System, AASS），通过打卡时间自动计算工作时段，以固定间隔驱动舵机戳刺研究人员臀部，强制触发提肛反射。
+基于树莓派Pi 5的AI Agent赋能全自动提肛舵机系统（Anal Servo System, ASS），通过打卡时间自动计算工作时段，以固定间隔驱动舵机戳刺研究人员臀部，强制触发提肛反射。
 
 ## 硬件需求
 
